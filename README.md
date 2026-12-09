@@ -1,5 +1,7 @@
 # MiceScale
 
+> **Status: parked.** LinuxMice now runs its own plain WireGuard network itself (`lmice net`: a hub, one preshared key per member, the way in when Tailscale is down), which covers MiceScale's plain-WireGuard carrier. The Headscale carrier was not taken up. The code stays here as it was.
+
 MiceScale is a standalone carrier component for the LinuxMice private transport
 layer: it operationalizes plain WireGuard with no coordination server and, as
 an alternative, a self-hosted Headscale control server. Either way a fleet runs
